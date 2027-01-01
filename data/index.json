@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:41:40.827Z",
+  "updated": "2027-01-01T14:13:15.068Z",
   "total": 1891,
   "regions": {
     "MID": 389,
@@ -14,7 +14,7 @@
     "asda": {
       "ok": true,
       "count": 790,
-      "ms": 321
+      "ms": 262
     },
     "bp": {
       "ok": false,
@@ -23,17 +23,17 @@
     "esso_tesco": {
       "ok": true,
       "count": 197,
-      "ms": 194
+      "ms": 192
     },
     "jet": {
       "ok": true,
       "count": 11,
-      "ms": 64
+      "ms": 107
     },
     "morrisons": {
       "ok": true,
       "count": 1,
-      "ms": 115
+      "ms": 236
     },
     "mfg": {
       "ok": false,
@@ -42,7 +42,7 @@
     "rontec": {
       "ok": true,
       "count": 265,
-      "ms": 583
+      "ms": 807
     },
     "sainsburys": {
       "ok": false,
@@ -51,17 +51,17 @@
     "tesco": {
       "ok": true,
       "count": 515,
-      "ms": 653
+      "ms": 756
     },
     "applegreen": {
       "ok": true,
       "count": 65,
-      "ms": 610
+      "ms": 187
     },
     "moto": {
       "ok": true,
       "count": 47,
-      "ms": 359
+      "ms": 498
     },
     "shell": {
       "ok": false,
